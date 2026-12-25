@@ -18,6 +18,8 @@ Python, pandas. In progress.<br>[How I cleaned the data](https://andy-andrade.gi
 
 <br clear="left">
 
+&nbsp;
+
 <a href="https://andy-andrade.github.io/andyandrade.githu.io/Paddy-Yield.html"><img src="media/rice.png" align="left" width="330" alt="Rice yield per hectare on 996 farms by farm size. Farms of 4 hectares or more average higher yields."></a>
 
 ### Rice yield
@@ -27,6 +29,8 @@ Which of 44 variables predicts how much rice a farm grows? Farm size was enough.
 R, regression, lasso. Two-person class project.<br>[How we picked variables](https://andy-andrade.github.io/andyandrade.githu.io/Paddy-Yield.html)
 
 <br clear="left">
+
+&nbsp;
 
 <a href="https://andy-andrade.github.io/andyandrade.githu.io/Grasp-Pipeline.html"><img src="media/robot.jpg" align="left" width="330" alt="A simulated robot arm lifting a turbine blade. Without my changes the blade hangs down and slips. With them it stays level."></a>
 
@@ -38,6 +42,8 @@ MuJoCo. Four-person team, ended August 2026, not finished.<br>[How the grasp wor
 
 <br clear="left">
 
+&nbsp;
+
 <a href="https://campus-deadlines.vercel.app"><img src="media/deadlines.jpg" align="left" width="330" alt="The app over a prairie at sunset, with Lab 4 due next."></a>
 
 ### Campus Deadlines
@@ -47,6 +53,8 @@ A web app that puts course deadlines from Canvas, email and syllabi in one list.
 Python, Flask, Postgres. Live.<br>[Try the demo](https://campus-deadlines.vercel.app) or read [how it reads dates](https://andy-andrade.github.io/andyandrade.githu.io/Deadline-App.html)
 
 <br clear="left">
+
+&nbsp;
 
 <a href="https://andy-andrade.github.io/andyandrade.githu.io/Photo-Cleaner.html"><img src="media/cleaner.jpg" align="left" width="330" alt="Three screens of the Android app: the start screen, photos being checked, and two look-alike photos to choose between."></a>
 
