@@ -14,7 +14,7 @@ I'm a statistics student at UIUC with a computer science minor, graduating May 2
 
 Can a readable equation explain stock returns beyond momentum? So far I've built and cleaned a dataset of 501 stocks and 1.3 million daily rows, and engineered four features. Modeling and backtesting are still ahead.
 
-Python, pandas. In progress.<br>[How I cleaned the data](https://andy-andrade.github.io/andyandrade.githu.io/SP500-Symbolic-Regression.html)
+Python, pandas. In progress.<br>[How I cleaned the data](https://andy-andrade.github.io/andyandrade.githu.io/SP500-Symbolic-Regression.html) or [see the code](https://github.com/Andy-Andrade/sp500-symbolic-regression)
 
 <br clear="left">
 
